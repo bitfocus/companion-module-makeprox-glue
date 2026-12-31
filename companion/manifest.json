@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "makeprox-glue",
+	"name": "makeprox-glue",
+	"shortname": "Glue",
+	"description": "Triggers buttons in MakeProX Glue",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-makeprox-glue.git",
+	"bugs": "https://github.com/bitfocus/companion-module-makeprox-glue/issues",
+	"maintainers": [
+		{
+			"name": "Hannes Rüger",
+			"email": "hannes@makeproaudio.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "MakeProX",
+	"products": ["Glue"],
+	"keywords": ["MakeProAudio", "Controller"]
+}
